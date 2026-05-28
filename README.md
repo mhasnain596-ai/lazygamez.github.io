@@ -1,0 +1,1 @@
+# lazygamez.github.io
